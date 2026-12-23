@@ -1,0 +1,14 @@
+
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "LEVELUP",
+  "alternateName": "LEVELUP Gaming Marketplace",
+  "url": "https://undangandigital-ux.github.io/LEVELUP/",
+  "description": "Premium Gaming Top Up Marketplace",
+  "inLanguage": "id-ID",
+  "publisher": {
+    "@type": "Organization",
+    "name": "LEVELUP"
+  }
+}

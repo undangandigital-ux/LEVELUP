@@ -1,0 +1,36 @@
+
+{
+  "brand": {
+    "name": "LEVELUP",
+    "tagline": "GAMING MARKETPLACE",
+    "description": "Premium Gaming Top Up Marketplace",
+    "established": 2026
+  },
+  "website": {
+    "url": "https://undangandigital-ux.github.io/LEVELUP/",
+    "language": "id",
+    "defaultTheme": "dark"
+  },
+  "features": {
+    "darkMode": true,
+    "gameSearch": true,
+    "gameCategoryFilter": true,
+    "orderTracking": true,
+    "responsive": true
+  },
+  "payment": {
+    "provider": "midtrans",
+    "methods": [
+      "QRIS",
+      "BCA",
+      "BRI",
+      "BNI",
+      "MANDIRI",
+      "BSI",
+      "DANA",
+      "OVO",
+      "GOPAY",
+      "SHOPEEPAY"
+    ]
+  }
+}

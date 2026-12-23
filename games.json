@@ -1,0 +1,103 @@
+
+{
+  "games": [
+    {
+      "id": "mobile-legends",
+      "name": "Mobile Legends",
+      "category": "mobile",
+      "type": "DIAMOND TOP UP",
+      "image": "mobile-legends.png",
+      "tag": "POPULAR",
+      "description": "Battle your way to victory.",
+      "active": true,
+      "packages": [
+        {"name": "86 Diamonds", "price": 20000},
+        {"name": "172 Diamonds", "price": 39000},
+        {"name": "257 Diamonds", "price": 58000},
+        {"name": "344 Diamonds", "price": 77000},
+        {"name": "706 Diamonds", "price": 155000},
+        {"name": "1412 Diamonds", "price": 305000}
+      ]
+    },
+    {
+      "id": "free-fire",
+      "name": "Free Fire",
+      "category": "mobile",
+      "type": "DIAMOND TOP UP",
+      "image": "free-fire.png",
+      "tag": "POPULAR",
+      "description": "Drop in. Fight. Survive.",
+      "active": true,
+      "packages": [
+        {"name": "70 Diamonds", "price": 10000},
+        {"name": "140 Diamonds", "price": 20000},
+        {"name": "355 Diamonds", "price": 50000},
+        {"name": "720 Diamonds", "price": 99000},
+        {"name": "1450 Diamonds", "price": 199000}
+      ]
+    },
+    {
+      "id": "pubg-mobile",
+      "name": "PUBG Mobile",
+      "category": "mobile",
+      "type": "UC TOP UP",
+      "image": "pubg-mobile.png",
+      "tag": "TRENDING",
+      "description": "Survive and dominate.",
+      "active": true,
+      "packages": [
+        {"name": "60 UC", "price": 15000},
+        {"name": "325 UC", "price": 75000},
+        {"name": "660 UC", "price": 149000},
+        {"name": "1800 UC", "price": 379000}
+      ]
+    },
+    {
+      "id": "genshin-impact",
+      "name": "Genshin Impact",
+      "category": "mobile",
+      "type": "GENESIS CRYSTAL",
+      "image": "genshin-impact.png",
+      "tag": "ADVENTURE",
+      "description": "Explore a world of adventure.",
+      "active": true,
+      "packages": [
+        {"name": "60 Crystal", "price": 16000},
+        {"name": "300 + 30 Crystal", "price": 79000},
+        {"name": "980 + 110 Crystal", "price": 249000}
+      ]
+    },
+    {
+      "id": "valorant",
+      "name": "Valorant",
+      "category": "pc",
+      "type": "VALORANT POINTS",
+      "image": "valorant.png",
+      "tag": "PC GAMING",
+      "description": "Precision is everything.",
+      "active": true,
+      "packages": [
+        {"name": "125 VP", "price": 15000},
+        {"name": "420 VP", "price": 50000},
+        {"name": "700 VP", "price": 80000},
+        {"name": "1375 VP", "price": 150000}
+      ]
+    },
+    {
+      "id": "roblox",
+      "name": "Roblox",
+      "category": "mobile",
+      "type": "ROBUX TOP UP",
+      "image": "roblox.png",
+      "tag": "POPULAR",
+      "description": "Create your own universe.",
+      "active": true,
+      "packages": [
+        {"name": "80 Robux", "price": 16000},
+        {"name": "160 Robux", "price": 32000},
+        {"name": "400 Robux", "price": 79000},
+        {"name": "800 Robux", "price": 149000}
+      ]
+    }
+  ]
+}
