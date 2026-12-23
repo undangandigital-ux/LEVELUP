@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cek Pesanan | LEVELUP</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="../index.html" class="logo">LEVEL<span>UP.</span></a>
+        <a href="../index.html">Home</a>
+    </div>
+</header>
+
+<section class="games-section">
+    <div class="container">
+
+        <h1>Cek Status Pesanan</h1>
+        <p>Masukkan kode pesanan kamu.</p>
+
+        <form id="status-form" class="panel">
+
+            <div class="field">
+                <label for="order-id">Kode Pesanan</label>
+                <input
+                    type="text"
+                    id="order-id"
+                    placeholder="Contoh LV123456789"
+                    required
+                >
+            </div>
+
+            <button class="primary-button" type="submit">
+                Cari Pesanan
+            </button>
+
+        </form>
+
+        <div id="order-result" class="panel" aria-live="polite"></div>
+
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script type="module" src="../js/checkout.js"></script>
+
+</body>
+</html>

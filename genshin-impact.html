@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genshin Impact - LEVELUP</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-game="Genshin Impact" data-server-required="true">
+
+<header class="navbar">
+    <a href="../index.html" class="logo">LEVEL<span>UP</span></a>
+    <a href="../index.html" class="back-home">← Kembali</a>
+</header>
+
+<main class="topup-container">
+    <section class="game-header">
+        <h1>Genshin Impact</h1>
+        <p>Top Up Genesis Crystals.</p>
+    </section>
+
+    <section class="topup-form">
+        <h2>1. Masukkan UID</h2>
+        <input id="userId" type="text" placeholder="Masukkan Genshin UID">
+
+        <div id="serverGroup">
+            <h2>2. Pilih Server</h2>
+            <input id="serverId" type="text" placeholder="Asia / Europe / America / TW-HK-MO">
+        </div>
+
+        <h2>3. Pilih Nominal Genesis Crystals</h2>
+        <div class="robux-options">
+            <button class="robux-card" data-product="60 Genesis Crystals" data-price="16000">
+                <h3>💎 60 Crystals</h3><p>Rp16.000</p>
+            </button>
+            <button class="robux-card" data-product="300 Genesis Crystals" data-price="79000">
+                <h3>💎 300 Crystals</h3><p>Rp79.000</p>
+            </button>
+            <button class="robux-card" data-product="980 Genesis Crystals" data-price="249000">
+                <h3>💎 980 Crystals</h3><p>Rp249.000</p>
+            </button>
+            <button class="robux-card" data-product="1980 Genesis Crystals" data-price="479000">
+                <h3>💎 1980 Crystals</h3><p>Rp479.000</p>
+            </button>
+        </div>
+
+        <h2>4. Ringkasan Pesanan</h2>
+        <div class="order-summary">
+            <p>Game: Genshin Impact</p>
+            <p>Produk: <span id="selectedProduct">Belum dipilih</span></p>
+            <p>Total: <strong id="totalPrice">Rp0</strong></p>
+        </div>
+
+        <button id="checkoutBtn" class="checkout-btn">Lanjutkan Checkout</button>
+    </section>
+</main>
+
+<script src="../js/topup-game.js"></script>
+</body>
+</html>

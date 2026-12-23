@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUBG Mobile - LEVELUP</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-game="PUBG Mobile" data-server-required="true">
+
+<header class="navbar">
+    <a href="../index.html" class="logo">LEVEL<span>UP</span></a>
+    <a href="../index.html" class="back-home">← Kembali</a>
+</header>
+
+<main class="topup-container">
+    <section class="game-header">
+        <h1>PUBG Mobile</h1>
+        <p>Top Up Unknown Cash (UC).</p>
+    </section>
+
+    <section class="topup-form">
+        <h2>1. Masukkan Character ID</h2>
+        <input id="userId" type="text" placeholder="Masukkan Character ID">
+
+        <div id="serverGroup">
+            <h2>2. Masukkan Server / Region</h2>
+            <input id="serverId" type="text" placeholder="Masukkan server atau region">
+        </div>
+
+        <h2>3. Pilih Nominal UC</h2>
+        <div class="robux-options">
+            <button class="robux-card" data-product="60 UC" data-price="16000">
+                <h3>60 UC</h3><p>Rp16.000</p>
+            </button>
+            <button class="robux-card" data-product="325 UC" data-price="79000">
+                <h3>325 UC</h3><p>Rp79.000</p>
+            </button>
+            <button class="robux-card" data-product="660 UC" data-price="159000">
+                <h3>660 UC</h3><p>Rp159.000</p>
+            </button>
+            <button class="robux-card" data-product="1800 UC" data-price="399000">
+                <h3>1800 UC</h3><p>Rp399.000</p>
+            </button>
+        </div>
+
+        <h2>4. Ringkasan Pesanan</h2>
+        <div class="order-summary">
+            <p>Game: PUBG Mobile</p>
+            <p>Produk: <span id="selectedProduct">Belum dipilih</span></p>
+            <p>Total: <strong id="totalPrice">Rp0</strong></p>
+        </div>
+
+        <button id="checkoutBtn" class="checkout-btn">Lanjutkan Checkout</button>
+    </section>
+</main>
+
+<script src="../js/topup-game.js"></script>
+</body>
+</html>

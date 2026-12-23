@@ -1,0 +1,290 @@
+@media (max-width: 1000px) {
+    .hero-container {
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 65px;
+    }
+
+    .hero-visual {
+        transform: scale(.9);
+    }
+
+    .games-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-links {
+        gap: 45px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .nav-container {
+        height: 70px;
+    }
+
+    .brand-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .brand-text h2 {
+        font-size: 19px;
+    }
+
+    .navigation {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        padding: 25px 5%;
+        background: var(--bg-secondary);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        gap: 23px;
+    }
+
+    .navigation.show {
+        display: flex;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .menu-button {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        padding: 8px;
+    }
+
+    .menu-button span {
+        width: 22px;
+        height: 2px;
+        background: var(--text);
+        border-radius: 3px;
+    }
+
+    .hero {
+        padding: 70px 0 55px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-label,
+    .hero-buttons,
+    .hero-trust {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(55px, 12vw, 75px);
+        letter-spacing: -3px;
+    }
+
+    .hero-description {
+        margin: auto;
+    }
+
+    .hero-visual {
+        min-height: 380px;
+        margin-top: 10px;
+    }
+
+    .hero-art {
+        height: 330px;
+    }
+
+    .hero-symbol {
+        width: 150px;
+        height: 150px;
+    }
+
+    .symbol-inner {
+        font-size: 60px;
+    }
+
+    .hero-orbit {
+        width: 320px;
+        height: 320px;
+    }
+
+    .orbit-two {
+        width: 360px;
+        height: 360px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-item:nth-child(2) {
+        border-right: none;
+    }
+
+    .stat-item:nth-child(-n+2) {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .game-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .games-grid {
+        gap: 15px;
+    }
+
+    .game-image {
+        height: 170px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta-card {
+        padding: 45px 30px;
+    }
+
+    .cta-decoration {
+        right: -30px;
+        font-size: 150px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+    }
+
+    .brand-text small {
+        font-size: 7px;
+    }
+
+    .hero h1 {
+        font-size: 52px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .hero-trust {
+        gap: 15px;
+    }
+
+    .trust-item {
+        gap: 7px;
+    }
+
+    .trust-item strong {
+        font-size: 9px;
+    }
+
+    .trust-item small {
+        font-size: 8px;
+    }
+
+    .hero-visual {
+        min-height: 330px;
+    }
+
+    .hero-art {
+        width: 250px;
+        height: 290px;
+    }
+
+    .hero-orbit {
+        width: 270px;
+        height: 270px;
+    }
+
+    .orbit-two {
+        width: 300px;
+        height: 300px;
+    }
+
+    .floating-card {
+        padding: 10px;
+    }
+
+    .floating-card-one {
+        right: 0;
+    }
+
+    .floating-card-two {
+        left: 0;
+    }
+
+    .floating-card strong {
+        font-size: 9px;
+    }
+
+    .floating-card small {
+        font-size: 8px;
+    }
+
+    .stat-item strong {
+        font-size: 26px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .section-heading h2,
+    .features-heading h2 {
+        font-size: 32px;
+    }
+
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .game-image {
+        height: 210px;
+    }
+
+    .game-categories {
+        gap: 6px;
+    }
+
+    .category-btn {
+        padding: 10px 12px;
+        font-size: 9px;
+    }
+
+    .cta-content h2 {
+        font-size: 36px;
+    }
+
+    .footer-links {
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        line-height: 1.8;
+    }
+}

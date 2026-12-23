@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | LEVELUP</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <main class="dashboard" id="admin-content" hidden>
+        <header class="dashboard-header">
+            <div>
+                <h1>ADMIN DASHBOARD</h1>
+                <p>Panel pengelolaan Top Up Game</p>
+            </div>
+            <button type="button" id="logoutBtn">Logout</button>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Pesanan</h3>
+                <p id="totalOrders">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingOrders">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Berhasil</h3>
+                <p id="successOrders">0</p>
+            </div>
+        </section>
+
+        <section class="orders-section">
+            <h2>Pesanan Terbaru</h2>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col">Kode Pesanan</th>
+                            <th scope="col">Customer</th>
+                            <th scope="col">Produk</th>
+                            <th scope="col">Total</th>
+                            <th scope="col">Pembayaran</th>
+                            <th scope="col">Status Pesanan</th>
+                            <th scope="col">Tanggal</th>
+                            <th scope="col">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="ordersTable" aria-live="polite">
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script type="module" src="../js/dashboard.js"></script>
+
+</body>
+</html>

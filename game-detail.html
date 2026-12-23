@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Game | LEVELUP</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/checkout.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="../index.html" class="logo">LEVEL<span>UP.</span></a>
+        <a href="checkout.html">Keranjang ↗</a>
+    </div>
+</header>
+
+<main class="games-section">
+    <div class="container">
+
+        <h1>Pilih Nominal Top Up</h1>
+        <p id="game-name"></p>
+        <p id="detail-message" role="status" aria-live="polite" hidden></p>
+
+        <form id="topup-form">
+
+            <div class="field">
+                <label for="user-id">User ID / Player ID</label>
+                <input
+                    type="text"
+                    id="user-id"
+                    placeholder="Masukkan User ID"
+                    required
+                >
+            </div>
+
+            <div class="field">
+                <label for="server-id">Zone ID / Server (jika diperlukan)</label>
+                <input
+                    type="text"
+                    id="server-id"
+                    placeholder="Masukkan Zone ID"
+                >
+            </div>
+
+            <h3>Pilih Nominal</h3>
+
+            <div id="package-grid" class="package-grid"></div>
+
+            <button type="submit" class="primary-button">
+                Tambahkan ke Keranjang
+            </button>
+
+        </form>
+
+    </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script type="module" src="../js/checkout.js"></script>
+
+</body>
+</html>
