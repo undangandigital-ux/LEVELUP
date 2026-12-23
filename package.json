@@ -1,0 +1,21 @@
+
+{
+  "name": "levelup-gaming-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium Gaming Top Up Marketplace",
+  "author": "LEVELUP",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.57.0"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0"
+  }
+}
